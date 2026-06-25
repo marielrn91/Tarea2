@@ -1,0 +1,225 @@
+.auth-page,
+.flights-page {
+  width: min(100%, 960px);
+  margin: 0 auto;
+  padding: 40px 24px;
+  box-sizing: border-box;
+}
+
+.auth-page {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+}
+
+.panel {
+  width: min(100%, 420px);
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: left;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+
+.panel h1,
+.topbar h1 {
+  margin-top: 0;
+}
+
+.form,
+.search-bar {
+  display: grid;
+  gap: 16px;
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  color: var(--text-h);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: var(--text-h);
+  background: var(--bg);
+  font: inherit;
+}
+
+button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: #fff;
+  background: var(--accent);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+button.secondary {
+  color: var(--accent);
+  background: transparent;
+}
+
+a {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.muted {
+  color: var(--text);
+}
+
+.message {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 6px;
+  color: var(--text-h);
+  background: var(--accent-bg);
+}
+
+.message.error {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.message.success {
+  color: #14532d;
+  background: #dcfce7;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.nav-actions a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.search-bar {
+  grid-template-columns: 1fr 1fr 1fr 1fr auto;
+  align-items: end;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.flight-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+  background: var(--bg);
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--social-bg);
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+td button {
+  min-height: 38px;
+}
+
+.booking-detail {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.booking-detail dl {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 0;
+}
+
+.booking-detail dt {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.booking-detail dd {
+  margin: 0;
+  color: var(--text-h);
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .auth-page,
+  .flights-page {
+    padding: 24px 16px;
+  }
+
+  .topbar,
+  .search-bar,
+  .booking-detail dl {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    display: grid;
+  }
+
+  .nav-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
